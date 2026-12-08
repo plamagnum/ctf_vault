@@ -1,0 +1,4 @@
+[
+{   "ip": "10.10.11.42",   "timestamp": "1733500000", "ports": [ {"port": 3306, "proto": "tcp", "status": "open", "reason": "syn-ack", "ttl": 63} ] },
+{   "ip": "10.10.11.42",   "timestamp": "1733500000", "ports": [ {"port": 80, "proto": "tcp", "service": {"name": "http", "banner": "HTTP/1.1 200 OK\r\nServer: Apache"}} ] },
+]

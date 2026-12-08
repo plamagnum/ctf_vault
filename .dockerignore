@@ -1,0 +1,5 @@
+.env
+.git
+samples
+docker/mysql
+*.md

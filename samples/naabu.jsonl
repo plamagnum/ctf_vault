@@ -1,0 +1,2 @@
+{"host":"vault.htb","ip":"10.10.11.42","port":22,"protocol":"tcp","tls":false,"timestamp":"2026-12-07T10:00:00Z"}
+{"host":"vault.htb","ip":"10.10.11.42","port":443,"protocol":"tcp","tls":true,"timestamp":"2026-12-07T10:00:00Z"}

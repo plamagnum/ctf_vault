@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="referrer" content="no-referrer">
+  <meta name="color-scheme" content="dark">
+  <title>CTF Vault</title>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%2310151c'/%3E%3Cpath d='M9 6v20M9 7h13l-3 5 3 5H9' stroke='%2339d98a' stroke-width='2.5' fill='none' stroke-linejoin='round'/%3E%3C/svg%3E">
+  <link rel="stylesheet" href="/assets/css/style.css">
+</head>
+<body>
+  <button id="sidebar-toggle" class="sidebar-toggle btn icon" type="button" aria-label="Меню">☰</button>
+
+  <aside class="sidebar" aria-label="Навігація">
+    <button id="nav-home" class="brand" type="button" title="На головну">
+      <span class="brand-mark">⚑</span> CTF&nbsp;Vault
+    </button>
+
+    <div class="search" role="search">
+      <div class="search-row">
+        <input id="search" type="search" placeholder="Пошук…  /" autocomplete="off" spellcheck="false" aria-label="Глобальний пошук">
+        <select id="search-scope" aria-label="Область пошуку"></select>
+      </div>
+      <div id="search-results" class="search-results" hidden></div>
+    </div>
+
+    <button id="nav-kb" class="nav-item" type="button">📚 Глобальні посилання / База знань</button>
+
+    <div class="filters">
+      <select id="filter-status" name="status" aria-label="Статус"></select>
+      <select id="filter-platform" name="platform" aria-label="Платформа"></select>
+      <select id="filter-category" name="category" aria-label="Категорія"></select>
+    </div>
+
+    <button id="new-target" class="btn primary block" type="button">+ Нова ціль</button>
+
+    <ul id="target-list" class="target-list" aria-label="Цілі"></ul>
+  </aside>
+
+  <main id="main" class="main" tabindex="-1">
+    <div class="loading">Завантаження…</div>
+  </main>
+
+  <div id="modal-root"></div>
+  <div id="toasts" class="toasts" aria-live="polite"></div>
+
+  <script type="module" src="/assets/js/app.js"></script>
+</body>
+</html>

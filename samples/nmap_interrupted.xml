@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<nmaprun scanner="nmap" args="nmap -sV 10.10.10.0/24" version="7.94">
+<host><status state="up"/><address addr="10.10.10.5" addrtype="ipv4"/><ports><port protocol="tcp" portid="445"><state state="open"/><service name="microsoft-ds" product="Microsoft Windows Server 2008 R2 - 2012 microsoft-ds" method="probed" ostype="Windows"/></port></ports></host>
+<host><status state="down"/><address addr="10.10.10.6" addrtype="ipv4"/></host>
+<host><status state="up"/><address addr="10.10.10.7" addrtype="ipv4"/><ports><port protocol="tcp" portid="88"><state state="open"/><service name="kerberos-sec" product="Microsoft Windows Kerberos" method="probed"/></port></ports></host>
+<host><status state="up"/><address addr="10.10.10.8" addrtype="ipv4"/><ports><port protocol="tcp" portid="3389"><state state="op

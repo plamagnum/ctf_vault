@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE nmaprun>
+<?xml-stylesheet href="file:///usr/bin/../share/nmap/nmap.xsl" type="text/xsl"?>
+<nmaprun scanner="nmap" args="nmap -p- --min-rate 5000 -oX nmap_quick.xml 10.10.11.42" start="1733500000" version="7.94" xmloutputversion="1.05">
+<host starttime="1733500001" endtime="1733500030"><status state="up" reason="echo-reply" reason_ttl="63"/>
+<address addr="10.10.11.42" addrtype="ipv4"/>
+<hostnames></hostnames>
+<ports><extraports state="closed" count="65532"><extrareasons reason="reset" count="65532" proto="tcp" ports="1-21,23-79"/></extraports>
+<port protocol="tcp" portid="22"><state state="open" reason="syn-ack" reason_ttl="63"/><service name="ssh" method="table" conf="3"/></port>
+<port protocol="tcp" portid="80"><state state="open" reason="syn-ack" reason_ttl="63"/><service name="http" method="table" conf="3"/></port>
+<port protocol="tcp" portid="8080"><state state="filtered" reason="no-response" reason_ttl="0"/><service name="http-proxy" method="table" conf="3"/></port>
+</ports>
+</host>
+<runstats><finished time="1733500030" timestr="Fri Dec  6 12:00:30 2024" summary="1 IP address (1 host up) scanned" elapsed="30" exit="success"/><hosts up="1" down="0" total="1"/></runstats>
+</nmaprun>

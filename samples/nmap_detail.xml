@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE nmaprun>
+<nmaprun scanner="nmap" args="nmap -sC -sV -p22,80 -oX nmap_detail.xml 10.10.11.42" start="1733500100" version="7.94">
+<host><status state="up" reason="echo-reply"/>
+<address addr="10.10.11.42" addrtype="ipv4"/>
+<hostnames><hostname name="vault.htb" type="user"/><hostname name="vault.htb" type="PTR"/></hostnames>
+<ports>
+<port protocol="tcp" portid="22"><state state="open" reason="syn-ack"/><service name="ssh" product="OpenSSH" version="8.9p1 Ubuntu 3ubuntu0.10" extrainfo="Ubuntu Linux; protocol 2.0" ostype="Linux" method="probed" conf="10"><cpe>cpe:/a:openbsd:openssh:8.9p1</cpe><cpe>cpe:/o:linux:linux_kernel</cpe></service><script id="ssh-hostkey" output="&#xa;  256 aa:bb:cc:dd (ECDSA)&#xa;  256 11:22:33:44 (ED25519)"><table><elem key="type">ecdsa-sha2-nistp256</elem></table></script></port>
+<port protocol="tcp" portid="80"><state state="open" reason="syn-ack"/><service name="http" product="Apache httpd" version="2.4.49" extrainfo="(Ubuntu)" method="probed" conf="10"><cpe>cpe:/a:apache:http_server:2.4.49</cpe></service><script id="http-title" output="Vault Login Portal"/><script id="http-server-header" output="Apache/2.4.49 (Ubuntu)"/></port>
+</ports>
+<os><osmatch name="Linux 5.0 - 5.14" accuracy="95" line="1"/><osmatch name="Linux 4.15" accuracy="90"/></os>
+<hostscript><script id="clock-skew" output="mean: 0s"/></hostscript>
+</host>
+</nmaprun>

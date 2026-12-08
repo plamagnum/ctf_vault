@@ -1,0 +1,5 @@
+{"commandline":"ffuf -u http://10.10.11.42/FUZZ -w common.txt -of json -o ffuf.json","time":"2026-12-07T10:05:00Z","results":[
+{"input":{"FFUFHASH":"abc","FUZZ":"admin"},"position":1,"status":301,"length":312,"words":20,"lines":10,"content-type":"text/html","redirectlocation":"http://10.10.11.42/admin/","url":"http://10.10.11.42/admin","duration":1000,"host":"10.10.11.42"},
+{"input":{"FUZZ":"server-status"},"position":2,"status":403,"length":277,"words":20,"lines":10,"redirectlocation":"","url":"http://10.10.11.42/server-status","host":"10.10.11.42"},
+{"input":{"FUZZ":"index.php"},"position":3,"status":200,"length":4123,"words":300,"lines":80,"redirectlocation":"","url":"http://10.10.11.42/index.php","host":"10.10.11.42"}
+],"config":{"autocalibration":false}}
